@@ -1,0 +1,2 @@
+- Capacidad de carga: 200 gr es suficiente
+- Resolución: 0,001 gr si es posible
