@@ -1,6 +1,6 @@
 # Wiki del Proyecto qcInsecta
 
-qcInsecta pretende ser un sistema de control de calidad para insectos. Debe entenderse control de calidad (QC) como el proceso de verificación de ciertos parámetros indicadores del estado morfológico de los individuos a estudiar. Con esto podemos incluir los parámetros indicadores en procesos de _QC comerciales_, _investigación_, _caracterización morfogenética_, etc.
+**qcInsecta** pretende ser un sistema de control de calidad para insectos. Debe entenderse control de calidad (QC) como el proceso de verificación de ciertos parámetros indicadores del estado morfológico de los individuos a estudiar. Con esto podemos incluir los parámetros indicadores en procesos de _QC comerciales_, _investigación_, _caracterización morfogenética_, etc.
 
 En los **procesos de calidad comerciales** los parámetros más interesantes a contemplar suelen ser la capacidad de búsqueda, su capacidad de alimentarse, tiempo de vida, capacidad de vuelo, ratios de supervivencia en condiciones controladas, fecundidad, fertilidad, tamaño, peso, etc. Por ejemplo, en el QC de enemigos naturales que se compran para el control de plagas, la capacidad de búsqueda, la fecundidad, la fertilidad o su ciclo de vida son esenciales para establecer la calidad del producto final. Sin embargo, este tipo de control no suele realizarse, por ser caro y laborioso. Normalmente el QC en estos casos se limita a un simple conteo, % de mortalidad y algunas observaciones subjetivas (estado de conservación o humedad aparente del sustrato).
 
