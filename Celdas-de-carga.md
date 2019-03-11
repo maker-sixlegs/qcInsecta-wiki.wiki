@@ -26,13 +26,54 @@ La configuración será:
 - Otro transmisor de celda de carga de 24 bits y varios canales: AD7714
 - Para señales débiles, antes del ADC es necesario montar un amplificador porque los niveles de tensión son muy bajos a la salida de la celula de carga. Se puede usar por ejemplo un ina125p o un operacional de baja figura de ruido como un op71
 - Tambien existen ADC con amplificador integrado, como el CS5532
+- El HT711 es mejor emplearlo a 5V, porque es menos susceptible a ruido
+- Una opción mejor al HT711 es el ADS1232 (http://www.ti.com/product/ADS1232), más documentado pero más complejo de montar
+- Revisar el tema de tara en: https://github.com/bogde/HX711/issues/32
+- Sobre ruidos en las mediciones: https://phidgets.wordpress.com/2014/05/12/noise-and-drift-in-load-cells/
+- Razones de fluctuaciones empleando HT711 (evitables tomando el promedio de varias medidas)
+     - Inducción del ruido recogido por los extensómetros y los cables de conexión
+     - Ruido generado en los circuitos de la placa HX711
+     - Las galgas extensométricas deben incorporarse en un puente de Wheatstone para compensar los cambios de resistencia debidos a las diferencias de temperatura
+- Ojo sobre la programación de la librería HT711
+> The function tare() sets the OFFSET parameter to the currently measured weight. This causes function get_value() and consequently also function get_units() to return zero (see HX711.h in de code section). Therefore you should include this function in the setup section of your sketch and not in the loop section. It is advisable to average over a number of readings, for example 20: tare(20). I am not sure why, but in seems common practice to include a considerable delay (f.e. 1 second) after the call to the function tare(20).
+
+> The function set_scale() sets the SCALE parameter to the float value between the parenthesis. Omitting a value sets SCALE = 1.0 You should set SCALE to such a value that the output from function get_units() is what you want it to be. For example: you have 1 kg on the scale and want an output in grams, then you have to set SCALE to such a value that get_units() returns 1000. Another example: you have 5 kg on the scale and want an output in kg then you have to set SCALE to such a value that get_units() returns 5. You should include this function in the setup section of your sketch and not in the loop section. Also here it is advisable to include a delay (experiment with it ).
+
+> Finally, in de loop section, the function get_units() should give you the "clean" weight, without the need to do any further corrections. And, as you did, it is advisable to average over a number of readings: get_units(10);
+
+- Interesante para tener en cuenta:
+`In my systems I store the offset in EEPROM, and can send a serial command to tare at any time. I also have an auto-tare function in my host code that triggers when the weight (and noise level) is below a certain threshold.This compensates for drift over time and temperature, which is normal in load cells, but also accumulation of debris`
 
 
 ### Dudas pendientes
 - ¿Cómo calibrar con un valor indicado, guardar ese valor en la eeprom, e iniciar leyéndolo?
 - Tomar el peso cuando han pasado x segundos, o bien cuando el valor no ha variado en los últimos segundos
+- Problemas de temperatura
+     - https://github.com/bogde/HX711/issues/13
+     - https://hackaday.io/project/1741-honeybee-hive-monitoring
+
+***
+Temperature Sensitivity
+From the CZL635 Spec Sheet link below:
+
+Temperature Effect on Span 2.5 g/°C
+Temperature Effect on Zero 5 g/°C
+From the CZL602X Spec Sheet link below:
+
+Temperature Effect on Span 0.02%F.S/10℃
+Temperature Effect on Zero 0.03%F.S/10℃
+Full Scale = 50 kg 
+
+.02% F.S/10℃
+.0002 * 50 kg = .01 kg / 10℃
+              = .001 kg / 1℃
+              = 1 g/ 1℃
+So the CZL602X are 2.5 times more stable than the CZL635
+
+***
 
 
 ***
 Fuentes
 - https://naylampmechatronics.com/blog/25_tutorial-trasmisor-de-celda-de-carga-hx711-ba.html
+- https://forum.arduino.cc
