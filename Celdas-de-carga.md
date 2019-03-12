@@ -27,6 +27,12 @@ La configuración será:
 - Para señales débiles, antes del ADC es necesario montar un amplificador porque los niveles de tensión son muy bajos a la salida de la celula de carga. Se puede usar por ejemplo un ina125p o un operacional de baja figura de ruido como un op71
 - Tambien existen ADC con amplificador integrado, como el CS5532
 - El HT711 es mejor emplearlo a 5V, porque es menos susceptible a ruido
+- Problemas de velocidad de lectura en HT711: https://forum.arduino.cc/index.php?topic=236974.0
+- Ficha técnica HT711: https://forum.arduino.cc/index.php?action=dlattach;topic=236974.0;attach=79627
+- Información adicional de HT711: https://www.dfrobot.com/wiki/index.php/Weight_Sensor_Module_V1
+
+
+
 - Una opción mejor al HT711 es el ADS1232 (http://www.ti.com/product/ADS1232), más documentado pero más complejo de montar
 - Revisar el tema de tara en: https://github.com/bogde/HX711/issues/32
 - Sobre ruidos en las mediciones: https://phidgets.wordpress.com/2014/05/12/noise-and-drift-in-load-cells/
