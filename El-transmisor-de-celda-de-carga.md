@@ -1,8 +1,8 @@
 
-**El transmisor de celda de carga HX711** es un módulo que actúa de interfaz entre la celda de carga y el microcontrolador, que transforma la lectura analógica a digital a través de su conversor A/D interno de 24 bits. Para utilizarlo es preciso que la celda tenga 4 hilos.
+**El transmisor de celda de carga HX711 ADC** (Analog to Digital Converter) es un módulo que actúa de interfaz entre la celda de carga y el microcontrolador, que transforma la lectura analógica a digital a través de su conversor A/D interno de 24 bits. Para utilizarlo es preciso que la celda tenga 4 hilos. 
 
 ## Configuraciones
-La configuración será:
+La configuración propuesta es:
 
 | Celda | Módulo HX711 | - | Módulo HX711 | Arduino |
 | :---: | :----: | :----: | :----: | :----: |
@@ -28,6 +28,16 @@ La configuración será:
 
 - Una opción mejor al HT711 es el ADS1232 (http://www.ti.com/product/ADS1232), más documentado pero más complejo de montar
 - Revisar el tema de tara en: https://github.com/bogde/HX711/issues/32
+
+- En cualquier implementación de un ADC, va a haber algún error en la medición. En muchos casos, el error se debe principalmente a la resolución del ADC, por lo que es seguro suponer que el error en la medición es más o menos la mitad de la resolución del ADC
+
+- El chip HX711 ADC incluye una amplificación de 128x de la señal, pero como esto también amplificará el ruido, y sé que la mayoría de los ADCs de 22-24 bits tienen un límite de ruido de alrededor de 20-21 bits, dudo que la amplificación esté ayudando con la resolución
+
+- temperature-stable resistors in a voltage divider (as long as any temperature variation is consistant, I should be able to remove it in software),
+
+
+
+
 - Sobre ruidos en las mediciones: https://phidgets.wordpress.com/2014/05/12/noise-and-drift-in-load-cells/
 - Razones de fluctuaciones empleando HT711 (evitables tomando el promedio de varias medidas)
      - Inducción del ruido recogido por los extensómetros y los cables de conexión
