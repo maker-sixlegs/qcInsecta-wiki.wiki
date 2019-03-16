@@ -35,7 +35,8 @@ La configuración propuesta es:
 
 - temperature-stable resistors in a voltage divider (as long as any temperature variation is consistant, I should be able to remove it in software),
 
-
+- Cada vez que se tara, se elimina el error de punto cero
+- Una forma de mejorar la resolución, es simplemente reducir el rango de peso
 
 
 - Sobre ruidos en las mediciones: https://phidgets.wordpress.com/2014/05/12/noise-and-drift-in-load-cells/
