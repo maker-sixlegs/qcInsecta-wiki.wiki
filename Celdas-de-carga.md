@@ -18,5 +18,27 @@ La sensibilidad viene expresada en mV/V. Por ello, en una celda de carga de 100 
 * En el caso de instalar una celda monoplato es preciso verificar que la dimensión del plato no exceden la capacidad de tolerancia de la celda; que el cruce de las diagonales del plato coincidan con el cruce de las diagonales de la vista en planta de la celda; y que el lado más largo del plato sea paralelo al lado más largo de la celda
 * Proteger las celdas de sobretensiones 
 
+### Interpretación de los parámetros principales
+* 
+
+
+
+
+
+
+
+
+
 
 Creep and MDLOR in that document says creep typically would decrease proportional to load. So if the creep is 50gm at 90% load (45kg), it might be 5gm at 9% load (4.5kg)
+
+V0 es la salida ideal sin carga (si MDLOR era cero) y VL es la salida ideal con carga L (si la fluencia era cero). Entonces si la fluencia es de 0.1% en 30 minutos y el MDLOR es de 0.2% en 10 minutos, cuando le pongo una carga L, la salida alcanzará VL y puede aumentar 0.1% en 30 minutos y se estabiliza, cuando despegue esta carga L, la salida alcanzará V0 pero puede disminuir 0.2% en 10 minutos y luego se estabiliza
+
+Puede utilizar esta fórmula para estimar la resolución libre de ruido: (carga total de la escala) / ((2^bits)*0.128*S) donde bits = bits libres de ruido y S=sensibilidad de la celda de carga en mV/V, siempre que la ganancia sea 128 (la habitual para el canal A del HX711), S sea inferior a 3.9 (por lo que 0.128*S<0.5), y que ninguna carga en la escala produzca un voltaje diferencial (a través de A+ y A-) de aproximadamente cero (es decir, que esté utilizando la mitad del rango completo del ADC).
+
+Si esas condiciones son verdaderas, entonces en su caso con carga a escala completa = 200.000 gr, bits = 16, y S=3,9 mV/V, entonces la resolución libre de ruido sería de 6 gr, o 1/32.000 de escala completa.  Para otro ejemplo, si de hecho bits=14 y si S=1mV/V, entonces NFR=95 gr, o 1/2.000 de escala completa.
+
+
+
+
+
