@@ -17,3 +17,6 @@ La sensibilidad viene expresada en mV/V. Por ello, en una celda de carga de 100 
 * Atender a los rangos de temperatura de funcionamiento de las celdas
 * En el caso de instalar una celda monoplato es preciso verificar que la dimensión del plato no exceden la capacidad de tolerancia de la celda; que el cruce de las diagonales del plato coincidan con el cruce de las diagonales de la vista en planta de la celda; y que el lado más largo del plato sea paralelo al lado más largo de la celda
 * Proteger las celdas de sobretensiones 
+
+
+Creep and MDLOR in that document says creep typically would decrease proportional to load. So if the creep is 50gm at 90% load (45kg), it might be 5gm at 9% load (4.5kg)
