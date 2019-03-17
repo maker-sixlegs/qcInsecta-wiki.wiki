@@ -46,11 +46,15 @@ El tiempo de respuesta de la celda de carga es otro factor a considerar para alg
 
 ## **2. Factores relativos a la carga**
 
-    * Debemos asegurarnos que la carga que se aplica a cada celda de carga se lleva a cabo según las especificaciones del fabricante. Una carga mal aplicada que por ejemplo, genera torsión, provoca que las celdas envíen un cambio de señal proporcional a la torsión, y no al peso de la carga.
-    * Para un pesaje preciso, las celdas de carga deben soportar por sí solas todo el peso a medir, independientemente de las conexiones rígidas, o las varillas de control que puedan emplearse para evitar el balanceo o la inclinación de la carga.
-    * En un diseño con un conjunto de celdas de carga, cada una y sus accesorios deben estar correctamente alineados, y las celdas de carga niveladas.
-    * La estructura bajo las celdas deber ser lo suficientemente fuerte para soportar el peso del recipiente y de su contenido, así como el peso de otros equipos que descansan en la misma estructura, sin provocar flexión. De este modo garantizamos que los conjuntos de puntos de carga permanezcan nivelados ±0,5% a carga completa, evitando cargas laterales no deseadas en las celdas de carga, que podrían afectar a la precisión.
-    * Si el recipiente de pesaje tiene patas largas y delgadas, las patas se pueden separar a medida que se carga material en el recipiente. Esto provocará la aparición de cargas laterales a las celdas de carga, y puede causar un bloqueo del sistema, lo que evita que las celdas de carga detecten la carga completa. Para compensar la aparición de estas fuerzas laterales, se recomienda agregar refuerzos transversales a las patas para fortalecer la estructura y preservar su precisión de pesaje.
+* Debemos asegurarnos que la carga que se aplica a cada celda de carga se lleva a cabo según las especificaciones del fabricante. Una carga mal aplicada que por ejemplo, genera torsión, provoca que las celdas envíen un cambio de señal proporcional a la torsión, y no al peso de la carga.
+
+* Para un pesaje preciso, las celdas de carga deben soportar por sí solas todo el peso a medir, independientemente de las conexiones rígidas, o las varillas de control que puedan emplearse para evitar el balanceo o la inclinación de la carga.
+
+* En un diseño con un conjunto de celdas de carga, cada una y sus accesorios deben estar correctamente alineados, y las celdas de carga niveladas.
+
+* La estructura bajo las celdas deber ser lo suficientemente fuerte para soportar el peso del recipiente y de su contenido, así como el peso de otros equipos que descansan en la misma estructura, sin provocar flexión. De este modo garantizamos que los conjuntos de puntos de carga permanezcan nivelados ±0,5% a carga completa, evitando cargas laterales no deseadas en las celdas de carga, que podrían afectar a la precisión.
+
+* Si el recipiente de pesaje tiene patas largas y delgadas, las patas se pueden separar a medida que se carga material en el recipiente. Esto provocará la aparición de cargas laterales a las celdas de carga, y puede causar un bloqueo del sistema, lo que evita que las celdas de carga detecten la carga completa. Para compensar la aparición de estas fuerzas laterales, se recomienda agregar refuerzos transversales a las patas para fortalecer la estructura y preservar su precisión de pesaje.
 
 ## **3. Fuerzas ambientales**
 
@@ -68,14 +72,14 @@ El tiempo de respuesta de la celda de carga es otro factor a considerar para alg
 
 Además de asegurar que las células de carga sólo miden el peso deseado, es igualmente importante asegurarse de que el controlador de peso sólo mide la señal eléctrica de la célula de carga. La interferencia de radiofrecuencia (RFI), interferencia electromecánica (EMI), humedad y temperatura pueden interferir con esta señal eléctrica.
 
-* RFI y EMI
+* **RFI y EMI**
     * Así como la vibración es ruido mecánico (es decir, interferencia) a una celda de carga, RFI y EMI se catalogan como ruido eléctrico a la señal de la celda de carga enviada desde las celdas al controlador de pesaje. Las fuentes RFI y EMI incluyen relámpagos, radios portátiles de dos vías, grandes líneas de energía, electricidad estática, solenoides y relés electromecánicos. Un paso importante para evitar que estas fuentes de ruido eléctrico afecten su precisión de pesaje es aislar la señal de bajo voltaje de la celda de carga (típicamente igual a una millonésima parte de una linterna de bolsillo) en un cable apantallado y, a continuación, colocar el cable en un conducto separado de los demás cables.
     * Hay que tener en cuenta que el blindaje del cable de la celda de carga también puede ser una puerta abierta para el ruido eléctrico. Para prevenir  el ruido que afecta el funcionamiento de la celda de carga, es preciso conectar a tierra correctamente el apantallamiento atándolo en un solo extremo a una tierra verdadera, para evitar que el apantallamiento forme un bucle de tierra.
 
-* Humedad 
+* **Humedad** 
     * La humedad que entra en la caja de empalmes del sistema de pesaje puede penetrar por sí misma en los cables de cada celda de carga y reducir la capacitancia entre las líneas de señal. Esto provoca que las líneas de excitación de las celdas de carga (las líneas que llevan la energía eléctrica a las celdas) se acoplen con las líneas de señal (las líneas que llevan las señales de las células de vuelta a la caja de empalmes), creando un ruido eléctrico que puede afectar la precisión del pesaje. Para evitar esto, se puede utilizar una caja de empalmes resistente al agua con clasificación NEMA 4 y taponar los orificios no utilizados de la caja de empalmes. Si hay una humedad excesiva en el entorno, se pueden emplear también celdas de carga selladas herméticamente tanto en la zona de galgas extensométricas como en la entrada de cables. La zona de galgas extensométricas debe estar soldada. La entrada de cable, que es la más vulnerable a la humedad porque la humedad puede absorberse a través del cable, debe tener una conexión soldada que incluya un cabezal hermético de vidrio a metal.
 
-* Temperatura
+* **Temperatura**
     * Un conducto que contenga el cableado de la celda de carga que está sujeto a grandes cambios de temperatura, o con una distancia de más de 15 metros desde la caja de empalmes hasta el controlador de pesaje (el transmisor), puede verse afectado por las fluctuaciones de temperatura, que causan cambios de resistencia del cable. Esto puede causar cambios en la excitación, provocando a su vez causando cambios en la señal de la celda de carga. Para evitar estos problemas de temperatura, es preferible emplear un cable de celda de carga de seis hilos, que permite al transmisor realizar lecturas ratiométricas de la señal de la celda de carga que ignoran los cambios inducidos por el cambio de excitación.
 
 ## **5. Instrumentación y control**
