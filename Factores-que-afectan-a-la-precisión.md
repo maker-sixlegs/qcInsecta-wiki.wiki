@@ -132,6 +132,10 @@ En [Geek4Bee](http://www.geek4bee.com/index.php/instructions/colony-monitoring/1
 
 ![Scale Sensor Adjustment](https://github.com/maker-sixlegs/qcInsecta-wiki/blob/master/resources/images/ScaleSensorAdjustment.jpg)
 
+En el [wiki de DFROBOT](https://www.dfrobot.com/wiki/index.php/Weight_Sensor_Module_V1), se muestra una configuración más clara:
+![Configuración para celda de carga](https://github.com/maker-sixlegs/qcInsecta-wiki/blob/master/resources/images/load_cell.jpg)
+
+
 ## **Una última advertencia**
 
 Lograr este tipo de precisión de pesaje significa considerar muchos factores, tanto mecánicos como operativos, que pueden afectar a nuestro sistema de pesaje. La elección de componentes de calidad especialmente adaptados a nuestra aplicación contribuirá en gran medida a garantizar que el sistema proporcione la precisión que necesitamos.
