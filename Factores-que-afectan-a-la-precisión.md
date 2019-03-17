@@ -1,6 +1,6 @@
 Es importante asegurarse de que el sistema de pesaje funciona con la mayor precisión posible, para lo que es necesario seleccionar los componentes adecuados para su aplicación, llevar a cabo una instalación correcta de los elementos, y adoptar medidas para controlar los parámetros ambientales y de otro tipo, que puedan afectar al sistema de medición.
 
-**1. Precisión de la célula de carga**
+## **1. Precisión de la célula de carga**
 
 La selección de una célula de carga de calidad, y adaptada a nuestras necesidades es vital. La información técnica que caracteriza la precisión de una célula de carga es:
 
@@ -44,14 +44,15 @@ En ocasiones, los errores de no linealidad y de histéresis, aparecen en las esp
 
 El tiempo de respuesta de la celda de carga es otro factor a considerar para algunas aplicaciones. La celda de carga típica se comporta como un resorte rígido que oscila, por lo que para lograr una lectura precisa del peso, la celda de carga debe asentarse, es decir, dejar de oscilar, **en menos tiempo que el período de pesaje requerido**. Mientras que el tiempo de respuesta de la celda de carga típicamente no es importante para una aplicación de dosificación, **una máquina llenadora rotativa o de control de alta velocidad requiere celdas de carga de respuesta rápida**. Estas celdas de carga amortiguan su propia frecuencia de oscilación natural cuando se les aplica una carga. Sin embargo, las celdas de carga no rechazan las vibraciones que se les aplican desde fuentes externas, como los equipos cercanos, por lo que es necesario aislar la carga.
 
-**2. Factores relativos a la carga**
+## **2. Factores relativos a la carga**
+
     * Debemos asegurarnos que la carga que se aplica a cada celda de carga se lleva a cabo según las especificaciones del fabricante. Una carga mal aplicada que por ejemplo, genera torsión, provoca que las celdas envíen un cambio de señal proporcional a la torsión, y no al peso de la carga.
     * Para un pesaje preciso, las celdas de carga deben soportar por sí solas todo el peso a medir, independientemente de las conexiones rígidas, o las varillas de control que puedan emplearse para evitar el balanceo o la inclinación de la carga.
     * En un diseño con un conjunto de celdas de carga, cada una y sus accesorios deben estar correctamente alineados, y las celdas de carga niveladas.
     * La estructura bajo las celdas deber ser lo suficientemente fuerte para soportar el peso del recipiente y de su contenido, así como el peso de otros equipos que descansan en la misma estructura, sin provocar flexión. De este modo garantizamos que los conjuntos de puntos de carga permanezcan nivelados ±0,5% a carga completa, evitando cargas laterales no deseadas en las celdas de carga, que podrían afectar a la precisión.
     * Si el recipiente de pesaje tiene patas largas y delgadas, las patas se pueden separar a medida que se carga material en el recipiente. Esto provocará la aparición de cargas laterales a las celdas de carga, y puede causar un bloqueo del sistema, lo que evita que las celdas de carga detecten la carga completa. Para compensar la aparición de estas fuerzas laterales, se recomienda agregar refuerzos transversales a las patas para fortalecer la estructura y preservar su precisión de pesaje.
 
-**3. Fuerzas ambientales**
+## **3. Fuerzas ambientales**
 
 * La influencia del viento. En sistemas de pesaje en el exterior (como en el ejemplo de las colmenas) con varias celdas, fuertes corrientes de viento laterales afectarán a las lecturas de las celdas colocadas a favor y en contra del viento, mostrando lecturas más ligeras y pesadas, respectivamente. En estos casos se recomienda instalar celdas de mayor capacidad. En ambientes interiores, el aire provocado por sistemas de ventilación o de aire acondicionado, pueden causar desviaciones de hasta 30 gramos. En este escenario se recomienda instalar una pantalla de plexiglás.
 
@@ -63,7 +64,7 @@ El tiempo de respuesta de la celda de carga es otro factor a considerar para alg
 
 * Diferencias de presión. Una diferencia de presión puede crear errores de pesaje al aplicar fuerzas no deseadas. Una diferencia de presión puede ocurrir, por ejemplo, cuando se instala un recipiente de pesaje entre un piso de planta presurizado y otro piso a presión ambiente. Para minimizar los errores de pesaje, es preciso calibrar las celdas de carga al nivel de presión constante del piso presurizado. Si la presurización no es constante, es preferible instalar el recipiente de pesaje en otro lugar. Otra forma de presión diferencial se crea en un recipiente de pesaje sin ventilación: Cuando el material fluye rápidamente a un recipiente de pesaje cerrado, desplaza un volumen de aire igual al volumen del material. Si el aire no puede escapar del recipiente a través de un respiradero, las conexiones flexibles que conectan la entrada de material y la tubería de salida al recipiente de pesaje se expandirá a medida que el aire no desplazado se inunde en él, y esta expansión aplicará fuerzas laterales a las celdas de carga, creando errores de pesaje.  Para prevenir este problema, se recomienda ventilar adecuadamente el recipiente de pesaje.
 
-**4. Interferencia con la transmisión de la señal**
+## **4. Interferencia con la transmisión de la señal**
 
 Además de asegurar que las células de carga sólo miden el peso deseado, es igualmente importante asegurarse de que el controlador de peso sólo mide la señal eléctrica de la célula de carga. La interferencia de radiofrecuencia (RFI), interferencia electromecánica (EMI), humedad y temperatura pueden interferir con esta señal eléctrica.
 
@@ -77,7 +78,7 @@ Además de asegurar que las células de carga sólo miden el peso deseado, es ig
 * Temperatura
     * Un conducto que contenga el cableado de la celda de carga que está sujeto a grandes cambios de temperatura, o con una distancia de más de 15 metros desde la caja de empalmes hasta el controlador de pesaje (el transmisor), puede verse afectado por las fluctuaciones de temperatura, que causan cambios de resistencia del cable. Esto puede causar cambios en la excitación, provocando a su vez causando cambios en la señal de la celda de carga. Para evitar estos problemas de temperatura, es preferible emplear un cable de celda de carga de seis hilos, que permite al transmisor realizar lecturas ratiométricas de la señal de la celda de carga que ignoran los cambios inducidos por el cambio de excitación.
 
-**5. Instrumentación y control**
+## **5. Instrumentación y control**
 
 Gracias a las indicaciones que hemos obtenido en las cuatro secciones anteriores, podremos asegurarnos que la señal de la celda de carga llegará al transmisor de la forma más limpia posible. Pero lo más probable es que la señal no esté totalmente limpia. ¿Por qué? Porque la celda de carga transmite una señal que representa una fuerza mecánica, y la vibración es una fuerza mecánica. De igual modo, el transmisor mide una señal eléctrica, y tanto RFI como EMI son señales eléctricas. Para ayudar a limpiar estas señales, será preciso seleccionar un transmisor que ayude a limpiar las señales de peso, y mejore la precisión del pesaje.
 
@@ -120,7 +121,14 @@ Como resultado, la fórmula para calcular el error total del sistema en el peor 
 
 En este ejemplo, el error total en el peor de los casos es de 0.34 libras (154,22 gramos). Este error lo obtendremos en el peor escenario. Un sistema de pesaje correctamente instalado obtendrá un error menor.
 
-- **Una última advertencia**
+
+## **6. Instalación del sensor**
+
+En [Geek4Bee](http://www.geek4bee.com/index.php/instructions/colony-monitoring/14-transmitter-weight-sensor-adjustment?showall=1) se explica a la perfección que existen varias opciones para ajustar los sensores de peso y la plataforma de pesaje. Cada una de las opciones difiere en la orientación y ubicación del sensor con respecto al centro de masa y cada opción, supone un escenario diferente entre los costos de implementación y la precisión de la medición. Incluye además una extensa tabla con los pros y contras de las siguientes opciones de configuración:
+
+![Scale Sensor Adjustment](https://github.com/maker-sixlegs/qcInsecta-wiki/blob/master/resources/images/ScaleSensorAdjustment.jpg)
+
+## **Una última advertencia**
 
 Lograr este tipo de precisión de pesaje significa considerar muchos factores, tanto mecánicos como operativos, que pueden afectar a nuestro sistema de pesaje. La elección de componentes de calidad especialmente adaptados a nuestra aplicación contribuirá en gran medida a garantizar que el sistema proporcione la precisión que necesitamos.
 
