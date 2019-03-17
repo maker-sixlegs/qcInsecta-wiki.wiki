@@ -9,3 +9,4 @@ Enlaces de interés:
 - [Nylamph Mechatronics](https://naylampmechatronics.com/blog/25_tutorial-trasmisor-de-celda-de-carga-hx711-ba.html)
 - [Wikipedia: Load cells](https://en.wikipedia.org/wiki/Load_cell)
 - [Wikipedia: Wheatstone Bridge](https://en.wikipedia.org/wiki/Wheatstone_bridge)
+- [Wifi DFROBOT](https://www.dfrobot.com/wiki/index.php)
