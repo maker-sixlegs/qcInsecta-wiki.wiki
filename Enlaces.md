@@ -7,3 +7,5 @@ Enlaces de interés:
 - [Geek4Bee](http://www.geek4bee.com/index.php/instructions/colony-monitoring/14-transmitter-weight-sensor-adjustment?showall=1)
 - [Omega](https://es.omega.com)
 - [Nylamph Mechatronics](https://naylampmechatronics.com/blog/25_tutorial-trasmisor-de-celda-de-carga-hx711-ba.html)
+- [Wikipedia: Load cells](https://en.wikipedia.org/wiki/Load_cell)
+- [Wikipedia: Wheatstone Bridge](https://en.wikipedia.org/wiki/Wheatstone_bridge)
