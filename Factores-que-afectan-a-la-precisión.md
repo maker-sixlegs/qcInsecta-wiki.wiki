@@ -41,15 +41,26 @@ En ocasiones, los errores de no linealidad y de histéresis, aparecen en las esp
 ![Gráfico mostrando la variación de medición por cambios en las condiciones ambientales (](https://github.com/maker-sixlegs/qcInsecta-wiki/blob/master/resources/images/temperatura.png)
 
 
+**2. Factores relativos a la carga**
+    * Debemos asegurarnos que la carga que se aplica a cada celda de carga se lleva a cabo según las especificaciones del fabricante. Una carga mal aplicada que por ejemplo, genera torsión, provoca que las celdas envíen un cambio de señal proporcional a la torsión, y no al peso de la carga.
+    * Para un pesaje preciso, las celdas de carga deben soportar por sí solas todo el peso a medir, independientemente de las conexiones rígidas, o las varillas de control que puedan emplearse para evitar el balanceo o la inclinación de la carga.
+    * En un diseño con un conjunto de celdas de carga, cada una y sus accesorios deben estar correctamente alineados, y las celdas de carga niveladas.
+    * La estructura bajo las celdas deber ser lo suficientemente fuerte para soportar el peso del recipiente y de su contenido, así como el peso de otros equipos que descansan en la misma estructura, sin provocar flexión. De este modo garantizamos que los conjuntos de puntos de carga permanezcan nivelados ±0,5% a carga completa, evitando cargas laterales no deseadas en las celdas de carga, que podrían afectar a la precisión.
+    * Si el recipiente de pesaje tiene patas largas y delgadas, las patas se pueden separar a medida que se carga material en el recipiente. Esto provocará la aparición de cargas laterales a las celdas de carga, y puede causar un bloqueo del sistema, lo que evita que las celdas de carga detecten la carga completa. Para compensar la aparición de estas fuerzas laterales, se recomienda agregar refuerzos transversales a las patas para fortalecer la estructura y preservar su precisión de pesaje.
 
+**3. Fuerzas ambientales**
 
+    * La influencia del viento. En sistemas de pesaje en el exterior (como en el ejemplo de las colmenas) con varias celdas, fuertes corrientes de viento laterales afectarán a las lecturas de las celdas colocadas a favor y en contra del viento, mostrando lecturas más ligeras y pesadas, respectivamente. En estos casos se recomienda instalar celdas de mayor capacidad. En ambientes interiores, el aire provocado por sistemas de ventilación o de aire acondicionado, pueden causar desviaciones de hasta 30 gramos. En este escenario se recomienda instalar una pantalla de plexiglás.
 
+    * Carga de choque. La carga de choque se produce cuando se vierte material pesado en un sistema de pesaje, provocando fuerzas mayor que la capacidad nominal del sistema y dañando el sistema. Usualmente se tiende a emplear celdas con una mayor capacidad de carga, para compensar esta carga de choque. Sin embargo, esta estrategia afectará directamente a la resolución del sistema, es decir, al incremento de peso más pequeño que el sistema puede pesar. Controlar el flujo de material hacia el sistema de pesaje a través de un alimentador o por ejemplo, una tolva, puede evitar este tipo de daños.
 
+    * Vibraciones. Las celdas de carga pueden interpretar las vibraciones de fuentes cercanas al sistema de pesaje, como ruido mecánico que pueden sumar al peso del material. Se compensa aislando el sistema de pesaje tanto como sea posible, o corrigiendo sus efectos a través del software.
 
+    * Cambios de temperatura. Como se contempla en la sección de parámetros y calibración, el sistema de pesaje está expuesto a grandes cambios de temperatura, se recomienda instalar celdas de carga y accesorios de montaje que puedan manejar los efectos que la expansión y contracción puedan provocar en la celda de carga.
 
+    * Diferencias de presión. Una diferencia de presión puede crear errores de pesaje al aplicar fuerzas no deseadas. Una diferencia de presión puede ocurrir, por ejemplo, cuando se instala un recipiente de pesaje entre un piso de planta presurizado y otro piso a presión ambiente. Para minimizar los errores de pesaje, es preciso calibrar las celdas de carga al nivel de presión constante del piso presurizado. Si la presurización no es constante, es preferible instalar el recipiente de pesaje en otro lugar. Otra forma de presión diferencial se crea en un recipiente de pesaje sin ventilación: Cuando el material fluye rápidamente a un recipiente de pesaje cerrado, desplaza un volumen de aire igual al volumen del material. Si el aire no puede escapar del recipiente a través de un respiradero, las conexiones flexibles que conectan la entrada de material y la tubería de salida al recipiente de pesaje se expandirá a medida que el aire no desplazado se inunde en él, y esta expansión aplicará fuerzas laterales a las celdas de carga, creando errores de pesaje.  Para prevenir este problema, se recomienda ventilar adecuadamente el recipiente de pesaje.
 
-
-
+**3. Fuerzas ambientales**
 
 
 
