@@ -24,8 +24,49 @@ La selección de una célula de carga de calidad, y adaptada a nuestras necesida
 En ocasiones, los errores de no linealidad y de histéresis, aparecen en las especificaciones combinados en una suma algebraica, llamado una especificación de error combinada. Por otro lado, ambos errores son menos predecibles y, por lo tanto, también son manejables.
 
 * **Non-repeatability**:
-    * La diferencia máxima entre lecturas de señales de salida para cargas de presión repetidas, bajo carga y condiciones de ambiente idénticas, se llama repetibilidad. Cuanto más cercanas estas lecturas sean, mejor será la repetibilidad.
+    * **La diferencia máxima entre lecturas de señales de salida para cargas de presión repetidas**, bajo carga y condiciones de ambiente idénticas, se llama repetibilidad. Cuanto más cercanas estas lecturas sean, mejor será la repetibilidad.
     * La no repetibilidad es la diferencia máxima entre las lecturas de salida de la celda de carga para cargas repetidas bajo condiciones de carga idénticas (es decir, ya sea aumentando la carga desde cero o disminuyendo la carga desde la capacidad nominal máxima de la celda de carga), e idénticas condiciones ambientales. La especificación de no repetibilidad es de ±0.01 por ciento sobre el rango completo de la celda de carga. La no repetibilidad puede afectar la medición del peso en cualquier aplicación de pesaje. Este error no puede ser corregido. **Puede determinar la especificación de no repetibilidad en el peor de los casos añadiendo el error de no repetibilidad al error combinado de la célula de carga**.
+
+* **Creep**: La fluencia es el cambio en la salida de la célula de carga a lo largo del tiempo cuando una carga permanece en la célula durante mucho tiempo. En un ciclo de llenado de 2 a 3 minutos, el fluencia no es un problema significativo. **Está relacionado con la calidad, el tipo de sensor y su capacidad de carga**. Este factor aparece ampliamente discutido en proyectos maker en los que se monitorea el peso de una colmena durante semanas (con cambios de hasta 3 Kg por semana). Para mitigar este error:
+    * Seleccionar el tipo de sensor apropiado.
+    * Considerar el peso mínimo y máximo de la carga, para seleccionar la capacidad adecuada.
+    * Es conveniente revisar los sensores, y volver a calibrarlos, de forma periódica.
+
+* **Temperatura**: Las celdas de carga de calidad están compensadas ante los errores de pesaje que puedan causar las diferencias de temperatura. Este error es significativo cuando el dispositivo de pesaje está sujeto a grandes cambios de temperatura, en cortos periodos de tiempo (incluso a lo largo de 24 horas), de modo que afecta a la sensibilidad de la celda de carga. Este error puede eliminarse de tres modos:
+    1. Emplear celdas de carga idénticas a las que se someten a la fuerza, pero con las celdas colocadas sin ser afectadas por la fuerza a medir, de modo que por medio de las celdas se puede conocer cuál es la fuerza neta aplicada.
+    2. Realizando la tara a cero de la balanza cada vez que vaya a iniciarse un pesaje, de modo que la sensibilidad de la celda de carga se restablezca, bajo las condiciones de temperatura actuales.
+    3. Corrigiendo por software la variación provocada por la temperatura (imprescindible en sistemas que mantienen el peso durante horas).
+    * Algunas fichas técnicas pueden indicar también la temperatura de funcionamiento, la temperatura compensada (el rango de temperaturas en el que se compensa la celda de carga para mantener la medición y el equilibrio dentro de los límites especificados), y el efecto de la temperatura sobre Span (span o salida nominal; Este valor es el cambio de producción debido a un cambio de 1°C de temperatura sobre el ambiente).
+    * En la siguiente gráfica puede observarse cómo este error puede manifestarse con la celda de carga sin peso:
+![Gráfico mostrando la variación de medición por cambios en las condiciones ambientales (](https://github.com/maker-sixlegs/qcInsecta-wiki/blob/master/resources/images/temperatura.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Considerando el tiempo de respuesta de su célula de carga
+El tiempo de respuesta de la celda de carga es otro factor a considerar para algunas aplicaciones. La celda de carga típica se comporta como un resorte rígido que oscila, por lo que para lograr una lectura precisa del peso, la celda de carga debe asentarse, es decir, dejar de oscilar, en menos tiempo que el período de pesaje requerido. Mientras que el tiempo de respuesta de la celda de carga típicamente no es importante para una aplicación de dosificación, una máquina llenadora rotativa o de control de alta velocidad requiere celdas de carga de respuesta rápida. Estas celdas de carga amortiguan su propia frecuencia de oscilación natural cuando se les aplica una carga. Sin embargo, las celdas de carga no rechazan las vibraciones que se les aplican desde fuentes externas, como los equipos cercanos, por lo que es necesario aislar la carga.
+
+
+
+
+
 
 
 
