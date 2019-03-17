@@ -128,7 +128,7 @@ En este ejemplo, el error total en el peor de los casos es de 0.34 libras (154,2
 
 ## **6. Instalación del sensor**
 
-En [Geek4Bee](http://www.geek4bee.com/index.php/instructions/colony-monitoring/14-transmitter-weight-sensor-adjustment?showall=1) se explica a la perfección que existen varias opciones para ajustar los sensores de peso y la plataforma de pesaje. Cada una de las opciones difiere en la orientación y ubicación del sensor con respecto al centro de masa y cada opción, supone un escenario diferente entre los costos de implementación y la precisión de la medición. Incluye además una extensa tabla con los pros y contras de las siguientes opciones de configuración:
+En [Geek4Bee](http://www.geek4bee.com/index.php/instructions/colony-monitoring/14-transmitter-weight-sensor-adjustment?showall=&start=1) se explica a la perfección que existen varias opciones para ajustar los sensores de peso y la plataforma de pesaje. Cada una de las opciones difiere en la orientación y ubicación del sensor con respecto al centro de masa y cada opción, supone un escenario diferente entre los costos de implementación y la precisión de la medición. Incluye además una extensa tabla con los pros y contras de las siguientes opciones de configuración:
 
 ![Scale Sensor Adjustment](https://github.com/maker-sixlegs/qcInsecta-wiki/blob/master/resources/images/ScaleSensorAdjustment.jpg)
 
