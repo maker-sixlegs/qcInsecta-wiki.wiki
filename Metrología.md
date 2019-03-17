@@ -14,4 +14,4 @@ En este capítulos se recogen conceptos y pruebas que pueden llevarse a cabo en 
 
 ***
 Capítulos relacionados:
-- [https://github.com/maker-sixlegs/qcInsecta-wiki/wiki/Factores-que-afectan-a-la-precisi%C3%B3n](Factores que afectan a la precisión)
+- [Factores que afectan a la precisión](https://github.com/maker-sixlegs/qcInsecta-wiki/wiki/Factores-que-afectan-a-la-precisi%C3%B3n)
