@@ -9,6 +9,8 @@
 Esquema del puente (Fuente: Wikipedia):
 ![Puente de Wheatstone](https://github.com/maker-sixlegs/qcInsecta-wiki/blob/master/resources/1024px-Wheatstonebridge.svg.png)
 
+Una galga extensiométrica es un dispositivo eléctrico hecho de un material cuya resistencia cambia con tensión, generalmente se manifiesta como deformación. Estos se utilizan en las celdas de carga diseñadas para desviar en respuesta a una carga. La mayoría de las celdas de carga están diseñadas con una configuración de viga que se dobla bajo carga, aunque algunos utilizan la extensión en la sección transversal resultante de compresión longitudinal o axial. Generalmente estos dan un resultado menos lineal que las configuraciones de flexión, haciendo presente la calibración. 
+
 ### Sensibilidad
 La sensibilidad viene expresada en mV/V. Por ello, en una celda de carga de 100 kg con una sensibilidad de 2mV/V, indica que si le aplicamos a la celda 10V de alimentación, y no le colocamos ningún peso, la celda envía una señal de 0.00 mV. Si le coloca un peso de 100 Kg, obtendremos 20mV de señal.
 
@@ -16,29 +18,10 @@ La sensibilidad viene expresada en mV/V. Por ello, en una celda de carga de 100 
 * Las celdas son instrumentos de precisión y deben manejarse con cuidado
 * Atender a los rangos de temperatura de funcionamiento de las celdas
 * En el caso de instalar una celda monoplato es preciso verificar que la dimensión del plato no exceden la capacidad de tolerancia de la celda; que el cruce de las diagonales del plato coincidan con el cruce de las diagonales de la vista en planta de la celda; y que el lado más largo del plato sea paralelo al lado más largo de la celda
+* Montar las células de carga en una estructura de soporte y una placa de base rígida asegura una transferencia de carga homogénea de la base de la célula de carga a la estructura de soporte. Esta estructura también debe tener la capacidad de soportar las fuerzas correspondientes a la carga. El montaje de soportes puede ser necesario para la adecuación a la instalación de células de carga
 * Proteger las celdas de sobretensiones 
 
-### Interpretación de los parámetros principales
-* 
-
-
-
-
-
-
-
-
-
-
-Creep and MDLOR in that document says creep typically would decrease proportional to load. So if the creep is 50gm at 90% load (45kg), it might be 5gm at 9% load (4.5kg)
-
-V0 es la salida ideal sin carga (si MDLOR era cero) y VL es la salida ideal con carga L (si la fluencia era cero). Entonces si la fluencia es de 0.1% en 30 minutos y el MDLOR es de 0.2% en 10 minutos, cuando le pongo una carga L, la salida alcanzará VL y puede aumentar 0.1% en 30 minutos y se estabiliza, cuando despegue esta carga L, la salida alcanzará V0 pero puede disminuir 0.2% en 10 minutos y luego se estabiliza
-
-Puede utilizar esta fórmula para estimar la resolución libre de ruido: (carga total de la escala) / ((2^bits)*0.128*S) donde bits = bits libres de ruido y S=sensibilidad de la celda de carga en mV/V, siempre que la ganancia sea 128 (la habitual para el canal A del HX711), S sea inferior a 3.9 (por lo que 0.128*S<0.5), y que ninguna carga en la escala produzca un voltaje diferencial (a través de A+ y A-) de aproximadamente cero (es decir, que esté utilizando la mitad del rango completo del ADC).
-
-Si esas condiciones son verdaderas, entonces en su caso con carga a escala completa = 200.000 gr, bits = 16, y S=3,9 mV/V, entonces la resolución libre de ruido sería de 6 gr, o 1/32.000 de escala completa.  Para otro ejemplo, si de hecho bits=14 y si S=1mV/V, entonces NFR=95 gr, o 1/2.000 de escala completa.
-
-
-
-
-
+### Definiciones y conceptos técnicos
+* [Transducer Techniques: Load Cell Terminology](https://www.transducertechniques.com/load-cell-terminology.aspx)
+* [Interface: Technical Library](https://www.interfaceforce.com/support/technical-library/)
+* [Control Weight: Load Cell Wire Colors](http://www.controlweigh.com/loadcell_colors.htm)
