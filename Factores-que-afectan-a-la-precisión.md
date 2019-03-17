@@ -40,6 +40,9 @@ En ocasiones, los errores de no linealidad y de histéresis, aparecen en las esp
     * En la siguiente gráfica puede observarse cómo este error puede manifestarse con la celda de carga sin peso:
 ![Gráfico mostrando la variación de medición por cambios en las condiciones ambientales (](https://github.com/maker-sixlegs/qcInsecta-wiki/blob/master/resources/images/temperatura.png)
 
+- **Considerando el tiempo de respuesta de la celda de carga**
+
+El tiempo de respuesta de la celda de carga es otro factor a considerar para algunas aplicaciones. La celda de carga típica se comporta como un resorte rígido que oscila, por lo que para lograr una lectura precisa del peso, la celda de carga debe asentarse, es decir, dejar de oscilar, **en menos tiempo que el período de pesaje requerido**. Mientras que el tiempo de respuesta de la celda de carga típicamente no es importante para una aplicación de dosificación, **una máquina llenadora rotativa o de control de alta velocidad requiere celdas de carga de respuesta rápida**. Estas celdas de carga amortiguan su propia frecuencia de oscilación natural cuando se les aplica una carga. Sin embargo, las celdas de carga no rechazan las vibraciones que se les aplican desde fuentes externas, como los equipos cercanos, por lo que es necesario aislar la carga.
 
 **2. Factores relativos a la carga**
     * Debemos asegurarnos que la carga que se aplica a cada celda de carga se lleva a cabo según las especificaciones del fabricante. Una carga mal aplicada que por ejemplo, genera torsión, provoca que las celdas envíen un cambio de señal proporcional a la torsión, y no al peso de la carga.
@@ -78,7 +81,7 @@ Además de asegurar que las células de carga sólo miden el peso deseado, es ig
 
 Gracias a las indicaciones que hemos obtenido en las cuatro secciones anteriores, podremos asegurarnos que la señal de la celda de carga llegará al transmisor de la forma más limpia posible. Pero lo más probable es que la señal no esté totalmente limpia. ¿Por qué? Porque la celda de carga transmite una señal que representa una fuerza mecánica, y la vibración es una fuerza mecánica. De igual modo, el transmisor mide una señal eléctrica, y tanto RFI como EMI son señales eléctricas. Para ayudar a limpiar estas señales, será preciso seleccionar un transmisor que ayude a limpiar las señales de peso, y mejore la precisión del pesaje.
 
-* Cómo funciona un transmisor capaz de limpiar la señal de pesaje
+- **Cómo funciona un transmisor capaz de limpiar la señal de pesaje**
 
 Veamos cómo un transmisor puede limpiar la señal de peso de una celda de carga. Contemplemos el caso de, por ejemplo, una señal proveniente de una tolva de pesaje típica. Teóricamente, la señal de pesaje se incrementará suavemente a medida que el material entre en la tolva. En realidad, la señal puede oscilar lentamente, debido a la oscilación y al balanceo de la tolva, o por la entrada del material en forma de pulsos, por culpa de un sinfín mal instalado. Vibraciones mecánicas, por ejemplo, de un agitador de tolva o de un equipo de proceso cercano, o ruido eléctrico, por ejemplo, de líneas eléctricas de gran tamaño cerca, también puede causar un rápido temblor en la señal.
 
@@ -86,20 +89,44 @@ Sin en cambio hacemos pasar la señal por un transmisor equipado con un filtro a
 
 Este promedio digital es especialmente útil para promediar de 1 a 250 lecturas por ciclo de pesaje (un valor que puede indicarse en la programación del software), cuando el sistema de pesaje está configurado para tomar lecturas de peso en incrementos de una unidad (por ejemplo, en incrementos de 1 kilo en lugar de incrementos de 5 kilo en un sistema con un rango de 200 kilos). En algunas aplicaciones, es posible que tengamos que utilizar un transmisor que también proporciona algoritmos que eliminan automáticamente los efectos de las fluctuaciones de la señal de hasta 0,25 hertzios.
 
+- **Requisitos del transmisor**
 
+El controlador de pesaje requiere varias otras características para asegurar la precisión durante el pesaje.
+**El transmisor debe tener un convertidor analógico-digital** que pueda sincronizarse con una frecuencia de línea de 60 hercios para evitar el problema del "zumbido de 60 hercios" causado por el ruido de las líneas eléctricas y los equipos de 60 hercios.
+**Los componentes internos del controlador deben proporcionar un blindaje de señal analógica** adecuado para aislar la señal de interferencias no deseadas. La circuitería analógica del transmisor también debe tener componentes eléctricos de alto grado para procesar con precisión las señales de peso de bajo voltaje de las células de carga.
+Por último, **consideraremos tres especificaciones clave del transmisor** de peso para asegurarse de que el sistema de pesaje es preciso:
 
+    - No linealidad: ±0,01 por ciento del rango (es decir, el rango operativo seleccionado del sistema de pesaje).
+    - Efecto de la temperatura en cero: ±0,0027 por ciento de margen por grado Fahrenheit.
+    - Efecto de la temperatura en la salida: ±0,0027 por ciento de margen por grado Fahrenheit.
 
+Al igual que con una célula de carga, los efectos de no linealidad en el controlador de pesaje son insignificantes para pequeños cambios de peso. También se puede ignorar el efecto de la temperatura en cero si el transmisor tara antes de iniciar el ciclo de pesaje. Sin embargo, es necesario tener en cuenta cómo los efectos de la temperatura en la salida pueden afectar a la precisión del pesaje.
 
+- **Qué precisión podemos esperar**
 
+Podemos calcular el error de pesaje total en el peor de los casos para un ejemplo de sistema de pesaje, de tal modo que podamos ver cómo los componentes del sistema afectan a la precisión. Consideraremos el peor de los casos de error total sólo para las células de carga y controlador de pesaje en un sistema de dosificación de incremento de peso. 
 
-Considerando el tiempo de respuesta de su célula de carga
-El tiempo de respuesta de la celda de carga es otro factor a considerar para algunas aplicaciones. La celda de carga típica se comporta como un resorte rígido que oscila, por lo que para lograr una lectura precisa del peso, la celda de carga debe asentarse, es decir, dejar de oscilar, en menos tiempo que el período de pesaje requerido. Mientras que el tiempo de respuesta de la celda de carga típicamente no es importante para una aplicación de dosificación, una máquina llenadora rotativa o de control de alta velocidad requiere celdas de carga de respuesta rápida. Estas celdas de carga amortiguan su propia frecuencia de oscilación natural cuando se les aplica una carga. Sin embargo, las celdas de carga no rechazan las vibraciones que se les aplican desde fuentes externas, como los equipos cercanos, por lo que es necesario aislar la carga.
+Este sistema pesa 400 libras de material en una tolva de pesaje de 100 libras, requiriendo que las celdas de carga soportar un total de al menos 500 libras. La tolva está suspendida de tres celdas de carga, cada una de ellas con un capacidad nominal de 200 libras, lo que da como resultado una capacidad total de 600 libras. Un cambio de temperatura de 20°F también se dará entre calibraciones estacionales del sistema.
 
+En un proceso de dosificación, sólo nos preocupan las especificaciones de los componentes del sistema de pesaje para no linealidad, no repetibilidad y efecto de la temperatura en la salida, ya que el error de no linealidad no es una preocupación, porque la dosificación es una secuencia de pesadas parciales.
 
+Como resultado, la fórmula para calcular el error total del sistema en el peor de los casos es:
 
+[(IT)2 + (LN)2 + (LT)2]1/2
 
+    - IT es el efecto de la temperatura del instrumento (controlador de peso) en la salida (0.000027 x 600 libras x 20°F).
+    - LN es la no repetibilidad de la célula de carga (0.0001 x 600 libras).
+    - LT es el efecto de la temperatura de la célula de carga en la salida (0.000008 x 500 libras x 20°F).
 
+En este ejemplo, el error total en el peor de los casos es de 0.34 libras (154,22 gramos). Este error lo obtendremos en el peor escenario. Un sistema de pesaje correctamente instalado obtendrá un error menor.
 
+- **Una última advertencia**
 
+Lograr este tipo de precisión de pesaje significa considerar muchos factores, tanto mecánicos como operativos, que pueden afectar a nuestro sistema de pesaje. La elección de componentes de calidad especialmente adaptados a nuestra aplicación contribuirá en gran medida a garantizar que el sistema proporcione la precisión que necesitamos.
 
+Estos componentes suelen tener unas especificaciones impresionantes en el peor de los casos, y su rendimiento real suele ser mejor que la especificación que indican. Como regla general, **seleccionaremos células de carga y un transmisor con precisiones 10 veces mejores que la precisión deseada del sistema**. Debemos prestar mucha atención a cómo **instalar y operar el sistema para evitar que las fuerzas mecánicas y el ruido eléctrico reduzcan la precisión del pesaje**.
 
+***
+Capítulos relacionados:
+- [Metrología](https://github.com/maker-sixlegs/qcInsecta-wiki/wiki/Metrología)
+- [El transmisor de la celda de carga](https://github.com/maker-sixlegs/qcInsecta-wiki/wiki/El-transmisor-de-celda-de-carga)
