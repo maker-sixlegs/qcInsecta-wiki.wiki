@@ -3,7 +3,10 @@
 - Resolución: 0,001 gr si es posible
 
 ## Definiciones
-**Una celda de carga es un transductor** capaz de convertir una fuerza aplicada, en una señal eléctrica. La flexión durante el proceso de pesaje se mide con galgas extensométricas unidas en puntos de la celda. Siempre y cuando la carga se aplique en el lugar adecuado de la célula de carga, los galgas extensométricas proporcionan un señal eléctrica proporcional. Este proceso se lleva a cabo a través de las galgas de la celda de carga, configuradas en un puente Wheatstone.
+**Una celda de carga es un transductor** capaz de convertir una fuerza aplicada, en una señal eléctrica. Las celdas de carga de galgas extensométricas convierten la carga que actúa sobre ellas en señales eléctricas. La medición se realiza con patrones de resistencias muy pequeños llamados galgas extensométricas (placas de circuito pequeñas y flexibles). Las galgas se adhieren a una viga o elemento estructural que se deforma cuando se aplica el peso, deformando a su vez la galga extensométrica. A medida que el extensómetro se deforma, su resistencia eléctrica cambia en proporción a la carga. 
+![Celda de carga montada](https://github.com/maker-sixlegs/qcInsecta-wiki/blob/master/resources/images/load_cell.jpg)
+
+Este proceso se lleva a cabo a través de las galgas de la celda de carga, configuradas en un puente Wheatstone.
 > El Puente de Wheatstone está conformado por cuatro resistencias, y configurado para determinar el valor de una resistencia desconocida, con las resistencias conectadas en dos conjuntos de dos resistencias. Se toman dos nodos para polarizar el puente, y los otros dos nodos para medir la diferencia de tensión.
 
 Esquema del puente (Fuente: Wikipedia):
