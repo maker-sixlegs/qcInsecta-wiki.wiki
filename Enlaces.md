@@ -10,3 +10,4 @@ Enlaces de interés:
 - [Wikipedia: Load cells](https://en.wikipedia.org/wiki/Load_cell)
 - [Wikipedia: Wheatstone Bridge](https://en.wikipedia.org/wiki/Wheatstone_bridge)
 - [Wifi DFROBOT](https://www.dfrobot.com/wiki/index.php)
+- [Phidgets Blog](https://phidgets.wordpress.com)
