@@ -28,4 +28,5 @@ La sensibilidad viene expresada en mV/V. Por ello, en una celda de carga de 100 
 ### Definiciones y conceptos técnicos
 * [Transducer Techniques: Load Cell Terminology](https://www.transducertechniques.com/load-cell-terminology.aspx)
 * [Interface: Technical Library](https://www.interfaceforce.com/support/technical-library/)
+* [https://www.phidgets.com/docs/Load_Cell_Primer#Load_Cell_Specification_Glossary](Phidgets: Load Cell Specification Glossary)
 * [Control Weight: Load Cell Wire Colors](http://www.controlweigh.com/loadcell_colors.htm)
