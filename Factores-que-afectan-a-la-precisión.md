@@ -126,7 +126,7 @@ Como resultado, la fórmula para calcular el error total del sistema en el peor 
 
 En este ejemplo, el error total en el peor de los casos es de 0.34 libras (154,22 gramos). Este error lo obtendremos en el peor escenario. Un sistema de pesaje correctamente instalado obtendrá un error menor.
 
-## **6. Ruido de datos y deriva**
+## **6. Ruido de datos**
 
 La recogida de datos de la celda de carga puede convertirse también en una fuente de ruido en los datos (no ruido mecánico o eléctrico). En la recogida de datos, la tasa de ganancia y la frecuencia en la transmisión de los datos son esenciales. En general, la **tasa de ganancia** debería ser la máxima configurable (por ejemplo, 128). Esto significa que la resolución de la configuración está al máximo, y se detectará hasta el más mínimo cambio durante las pesadas. La **frecuencia en la transmisión** de los datos afectará al ruido, por lo que en el software se lleva a cabo un promedio.
 
